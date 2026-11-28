@@ -1,0 +1,22 @@
+{
+ "algo": "moead",
+ "op": "sbx",
+ "red": "capurgana",
+ "seed": 1057,
+ "pop": 200,
+ "ngen": null,
+ "cfg": "default",
+ "n_eval": 60000,
+ "pymoo": "0.6.1.5",
+ "n_sol": 195,
+ "n_feasible": 195,
+ "n_soc_terminal_viol": 0,
+ "hv": 0.19497116386199567,
+ "tiempo_s": 178.34735420008656,
+ "init": "mixed_0+50%@5%",
+ "vectorized": true,
+ "constraint_handling": "penalty M=1e3",
+ "norm_source": "final",
+ "n_eval_target": 60000,
+ "pop_eff": 200
+}

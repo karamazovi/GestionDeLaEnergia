@@ -1,0 +1,4 @@
+red,n_bat,tau_vs_3,orden
+medellin,3,0.9999999999999999,agemoea2+de > nsga2+de > mopso+na > moead+de > nsga2+sbx
+medellin,6,0.7999999999999999,agemoea2+de > nsga2+de > moead+de > mopso+na > nsga2+sbx
+medellin,9,0.39999999999999997,agemoea2+de > moead+de > nsga2+de > nsga2+sbx > mopso+na

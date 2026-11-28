@@ -1,0 +1,22 @@
+{
+ "algo": "moead",
+ "op": "de",
+ "red": "medellin",
+ "seed": 259,
+ "pop": 200,
+ "ngen": null,
+ "cfg": "default",
+ "n_eval": 60000,
+ "pymoo": "0.6.1.5",
+ "n_sol": 186,
+ "n_feasible": 186,
+ "n_soc_terminal_viol": 0,
+ "hv": 0.587698778425654,
+ "tiempo_s": 318.05254149995744,
+ "init": "mixed_0+50%@5%",
+ "vectorized": true,
+ "constraint_handling": "penalty M=1e3",
+ "norm_source": "final",
+ "n_eval_target": 60000,
+ "pop_eff": 200
+}

@@ -1,0 +1,9 @@
+red,algo,modo,pop,ngen,n_eval,tiempo_s,ms_por_eval,pared_s,aceleracion,nota
+medellin,nsga2,vectorizado,200,10,2000,1.047,0.524,4.11,16.55,"un proceso, 1 worker, tiempo_s = minimize() sin carga de red; nsga2/moead pop 200 ngen 10; despues de acelerar _repair_battery"
+medellin,nsga2,elementwise,200,10,2000,17.341,8.671,21.0,1.0,"un proceso, 1 worker, tiempo_s = minimize() sin carga de red; nsga2/moead pop 200 ngen 10; despues de acelerar _repair_battery"
+medellin,moead,vectorizado,200,10,2000,4.994,2.497,11.4,3.9,"un proceso, 1 worker, tiempo_s = minimize() sin carga de red; nsga2/moead pop 200 ngen 10; despues de acelerar _repair_battery"
+medellin,moead,elementwise,200,10,2000,19.467,9.734,26.63,1.0,"un proceso, 1 worker, tiempo_s = minimize() sin carga de red; nsga2/moead pop 200 ngen 10; despues de acelerar _repair_battery"
+capurgana,nsga2,vectorizado,200,10,2000,0.944,0.472,3.87,13.24,"un proceso, 1 worker, tiempo_s = minimize() sin carga de red; nsga2/moead pop 200 ngen 10; despues de acelerar _repair_battery"
+capurgana,nsga2,elementwise,200,10,2000,12.503,6.251,16.21,1.0,"un proceso, 1 worker, tiempo_s = minimize() sin carga de red; nsga2/moead pop 200 ngen 10; despues de acelerar _repair_battery"
+capurgana,moead,vectorizado,200,10,2000,3.951,1.975,10.11,4.23,"un proceso, 1 worker, tiempo_s = minimize() sin carga de red; nsga2/moead pop 200 ngen 10; despues de acelerar _repair_battery"
+capurgana,moead,elementwise,200,10,2000,16.7,8.35,24.28,1.0,"un proceso, 1 worker, tiempo_s = minimize() sin carga de red; nsga2/moead pop 200 ngen 10; despues de acelerar _repair_battery"

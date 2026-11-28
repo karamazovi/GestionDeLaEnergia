@@ -1,0 +1,7 @@
+algo_i,algo_j,stat,p_raw,p_corrected,reject_h0,significant
+NSGA-III,MOEAD,26.0,2e-06,2e-06,True,✓
+NSGA-III,RVEA,2.0,0.0,0.0,True,✓
+NSGA-III,MOPSO,0.0,0.0,0.0,True,✓
+MOEAD,RVEA,1.0,0.0,0.0,True,✓
+MOEAD,MOPSO,0.0,0.0,0.0,True,✓
+RVEA,MOPSO,6.0,0.0,0.0,True,✓

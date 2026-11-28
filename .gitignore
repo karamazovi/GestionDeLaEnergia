@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+
+# LaTeX temporary files
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.toc
+*.bak*
+
+# Large zip archives
+*.zip
+
+# Resultados v2 voluminosos y bitácoras de corridas (T00)
+results_v2/raw/
+results_v2/logs/
+
+# Ajustes locales de Claude Code
+.claude/settings.local.json
+
+# PDFs de referencia: con derechos de autor, no van al repo
+refs/*.pdf
+
+# Paquete de envío: se regenera con python/t15_paquete_v2.py
+JES_submission/envio/
+*.blg
+*.spl
+*.bbl
+*-visual-qa.json

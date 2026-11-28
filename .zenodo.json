@@ -1,0 +1,14 @@
+{
+  "title": "Code and data for: How far are multi-objective metaheuristics from an exact Pareto front? Degradation-aware battery scheduling in DC microgrids",
+  "upload_type": "software",
+  "description": "Model, experiments and results of a study that benchmarks 13 configurations of seven multi-objective metaheuristics against a certified exact Pareto front for four-objective, degradation-aware battery scheduling in two Colombian DC microgrids (Medellín, 33 nodes, grid-connected; Capurganá, 27 nodes, isolated). Includes the DC power-flow and rainflow–Wöhler ageing model, the epsilon-constraint exact front with its SOCP certificate, all Pareto sets, metrics and statistics, and the scripts that build every figure and table of the manuscript submitted to the Journal of Energy Storage. Code: MIT. Data and results: CC BY 4.0.",
+  "creators": [
+    {"name": "Mena Palomeque, Jose", "affiliation": "Institución Universitaria Digital de Antioquia", "orcid": "0000-0003-4164-8885"},
+    {"name": "Zabala Daza, Juan Esteban", "affiliation": "ITM – Institución Universitaria"},
+    {"name": "Gomez Pemberty, Jhon", "affiliation": "Institución Universitaria Digital de Antioquia"}
+  ],
+  "keywords": ["battery scheduling", "battery degradation", "DC microgrids", "multi-objective optimization", "metaheuristics", "Pareto front", "epsilon-constraint", "energy storage"],
+  "license": "MIT",
+  "version": "v1.0-jes",
+  "language": "eng"
+}

@@ -1,0 +1,18 @@
+{
+ "algo": "moead",
+ "op": "de",
+ "red": "capurgana",
+ "seed": 7,
+ "pop": 200,
+ "ngen": 100,
+ "cfg": "default",
+ "n_eval": 20000,
+ "pymoo": "0.6.1.5",
+ "n_sol": 131,
+ "n_feasible": 131,
+ "n_soc_terminal_viol": 0,
+ "hv": 1.8064931982496364,
+ "tiempo_s": 221.8078339000349,
+ "init": "mixed_0+50%@5%",
+ "constraint_handling": "penalty M=1e3"
+}

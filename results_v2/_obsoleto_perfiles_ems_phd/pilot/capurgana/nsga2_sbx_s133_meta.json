@@ -1,0 +1,18 @@
+{
+ "algo": "nsga2",
+ "op": "sbx",
+ "red": "capurgana",
+ "seed": 133,
+ "pop": 200,
+ "ngen": 100,
+ "cfg": "default",
+ "n_eval": 20000,
+ "pymoo": "0.6.1.5",
+ "n_sol": 200,
+ "n_feasible": 200,
+ "n_soc_terminal_viol": 0,
+ "hv": 0.23342684683127785,
+ "tiempo_s": 203.24889639997855,
+ "init": "mixed_0+50%@5%",
+ "constraint_handling": "constraint_domination"
+}

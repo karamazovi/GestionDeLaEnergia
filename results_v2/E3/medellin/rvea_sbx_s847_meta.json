@@ -1,0 +1,22 @@
+{
+ "algo": "rvea",
+ "op": "sbx",
+ "red": "medellin",
+ "seed": 847,
+ "pop": 200,
+ "ngen": null,
+ "cfg": "default",
+ "n_eval": 60000,
+ "pymoo": "0.6.1.5",
+ "n_sol": 19,
+ "n_feasible": 19,
+ "n_soc_terminal_viol": 0,
+ "hv": 0.39878714439284374,
+ "tiempo_s": 51.91207880002912,
+ "init": "mixed_0+50%@5%",
+ "vectorized": true,
+ "constraint_handling": "constraint_domination",
+ "norm_source": "final",
+ "n_eval_target": 60000,
+ "pop_eff": 200
+}

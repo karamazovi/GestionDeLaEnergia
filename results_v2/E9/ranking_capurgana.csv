@@ -1,0 +1,4 @@
+red,n_bat,tau_vs_3,orden
+capurgana,3,0.9999999999999999,agemoea2+de > nsga2+de > mopso+na > moead+de > nsga2+sbx
+capurgana,6,0.7999999999999999,agemoea2+de > mopso+na > nsga2+de > moead+de > nsga2+sbx
+capurgana,9,0.7999999999999999,agemoea2+de > nsga2+de > mopso+na > nsga2+sbx > moead+de

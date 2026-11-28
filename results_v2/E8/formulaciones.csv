@@ -1,0 +1,15 @@
+aspecto,CC2024 (doi 10.1016/j.est.2024.112550),CC2025 (doi 10.1016/j.est.2025.115430),replica T09 (t09_sota.py cfg_cc),este trabajo v2
+objetivos,costo + perdidas,costo + perdidas,OF1 costo + OF2 perdidas,OF1 costo; OF2 perdidas; OF3 CO2; OF4 degradacion
+red,Medellin 33 nodos (datos Grisales 2023),Medellin 33 nodos (datos Grisales 2023),networks_sota medellin_cc_a / _b (I_max de Grisales),networks_v2 Medellin y Capurgana (Montano 2024 auditado)
+PV nodos,13; 25; 30,12; 25; 30,A: 13; B: 12,13; 25; 30
+baterias,"2000/1000/1500 kWh en 6/14/31","2000/1500/1000 kW en 6/14/31","A: kWh 2024; B: kW 2025 (10000/6000/4000 kWh)",Montano 2024 Tabla 3
+SoC,0.1-0.9; inicio = fin = 0.5,0.1-0.9; inicio = fin = 0.5,0.1-0.9; NLP SoC24 = 0.5; MOEA SoC24 >= 0.5,0.2-0.9; SoC24 >= SoC0
+eficiencia,no reportada,no reportada,eta_rt = 1,eta_rt = 0.95
+modelo bateria,lineal,lineal,lineal sin degradacion,rainflow + Wohler + calendario
+restricciones V/I,penalizacion beta = 1000,penalizacion beta = 1000,restricciones duras (G),restricciones duras (G)
+mantenimiento bateria,C_MB*P_B (valor en Grisales 2023),C_MB*P_B (valor en Grisales 2023),C_MB = 0.2913 USD/kWh sobre |P_B| (sensibilidad con 0),excluido (desgaste en OF4)
+perfiles,figuras (PV pico <= 65 %),figuras (Fig. 8/9),A: vectorial Fig. 3 de 2024; B: raster Fig. 8/9 de 2025,vectorial Fig. 2/3 de Montano 2024
+algoritmo,MOPSO N=93 t=981; MOALO N=100 t=1000,NSGA-II N=99 t=1000 Pc=0.6058 Pm=0.0456,NSGA-II (SBX 15/0.6058; PM 20/0.0456) y MOEA/D-DE,7 MOEA x 2 operadores
+evaluaciones,91233 / 100000,99000,99000,60000
+corridas,100,100,10 semillas,30 semillas
+caso base,6865.0130 USD; 1357.8724 kWh,6865.0130 USD; 1357.8724 kWh,A: 6866.0502 / 1357.8661; B: 6871.5740 / 1375.2246,—

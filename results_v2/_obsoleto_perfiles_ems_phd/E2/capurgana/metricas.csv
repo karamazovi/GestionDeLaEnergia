@@ -1,0 +1,2 @@
+red,n_puntos,n_relax_infactible,n_nlp_ok,n_sin_factible,n_frente,hv_exacto,min_norm_exacto,bajo_ideal_final,pct_piloto_dominado_tol0,pct_piloto_dominado_tol1e-6,n_piloto,gap_max,gap_mediana,gap_p95,n_certificados_1e6,n_gap_ok,val5_max_err_rel,val5_ok_0.5pct,t_relax_medio,t_nlp_medio
+capurgana,1000,342,658,0,372,1.07214335859904,-2.0128367950497741e-10,False,98.52524106636416,98.52524106636416,1763,7.061334455029844e-09,-3.654135061185219e-09,-4.00826359793639e-12,658,658,1.0356219829570166e-08,True,0.11260941899911264,1.1926208621013794

@@ -1,0 +1,17 @@
+# Entorno ems-jes (ver tasks/T00_entorno.md). Recomendado con conda-forge; con pip:
+numpy
+scipy
+pandas
+matplotlib
+pymoo==0.6.1.6
+moocore
+numba
+rainflow
+statsmodels
+pyomo
+optuna
+scikit-learn
+kmedoids
+requests
+pytest
+# IPOPT: conda install -c conda-forge ipopt  (pip no lo trae)

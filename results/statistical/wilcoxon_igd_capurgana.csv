@@ -1,0 +1,4 @@
+algo_i,algo_j,stat,p_raw,p_corrected,reject_h0,significant
+NSGA-II,NSGA-III,23.0,0.695312,0.695312,False,✗
+NSGA-II,MOEAD,0.0,0.001953,0.005859,True,✓
+NSGA-III,MOEAD,0.0,0.001953,0.005859,True,✓

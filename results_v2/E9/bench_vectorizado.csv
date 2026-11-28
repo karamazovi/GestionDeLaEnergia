@@ -1,0 +1,7 @@
+red,metodo,lote,ms_por_eval,aceleracion,nota_cpu_ocupada
+medellin,escalar_v2,50,22.684,1.00,CPU ocupada por la corrida T03 (4 nucleos): medida relativa
+medellin,vectorizado,50,1.172,19.36,CPU ocupada por la corrida T03 (4 nucleos): medida relativa
+medellin,vectorizado,200,1.048,21.65,CPU ocupada por la corrida T03 (4 nucleos): medida relativa
+capurgana,escalar_v2,50,8.841,1.00,CPU ocupada por la corrida T03 (4 nucleos): medida relativa
+capurgana,vectorizado,50,1.027,8.61,CPU ocupada por la corrida T03 (4 nucleos): medida relativa
+capurgana,vectorizado,200,1.027,8.61,CPU ocupada por la corrida T03 (4 nucleos): medida relativa

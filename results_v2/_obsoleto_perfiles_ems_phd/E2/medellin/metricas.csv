@@ -1,0 +1,2 @@
+red,n_puntos,n_relax_infactible,n_nlp_ok,n_sin_factible,n_frente,hv_exacto,min_norm_exacto,bajo_ideal_final,pct_piloto_dominado_tol0,pct_piloto_dominado_tol1e-6,n_piloto,gap_max,gap_mediana,gap_p95,n_certificados_1e6,n_gap_ok,val5_max_err_rel,val5_ok_0.5pct,t_relax_medio,t_nlp_medio
+medellin,1000,236,764,0,622,0.9162626386721234,0.0,False,86.42895156998404,86.53539116551357,1879,0.0008578407623532,-7.9387408817508e-09,0.00019899869196554517,669,764,1.7773424726042502e-08,True,0.23946765209984733,1.6232061588994693

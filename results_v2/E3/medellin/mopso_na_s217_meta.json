@@ -1,0 +1,22 @@
+{
+ "algo": "mopso",
+ "op": "na",
+ "red": "medellin",
+ "seed": 217,
+ "pop": 200,
+ "ngen": null,
+ "cfg": "default",
+ "n_eval": 60000,
+ "pymoo": "0.6.1.5",
+ "n_sol": 14,
+ "n_feasible": 14,
+ "n_soc_terminal_viol": 0,
+ "hv": 0.34489479756725133,
+ "tiempo_s": 55.68903190002311,
+ "init": "mixed_0+50%@5%",
+ "vectorized": true,
+ "constraint_handling": "penalty M=1e3",
+ "norm_source": "final",
+ "n_eval_target": 60000,
+ "pop_eff": 200
+}

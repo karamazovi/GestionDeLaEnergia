@@ -1,0 +1,24 @@
+name: ems-jes
+channels:
+  - conda-forge
+dependencies:
+  - rainflow
+  - optuna
+  - python=3.11
+  - numba
+  - requests
+  - statsmodels
+  - pyomo
+  - pandas
+  - pymoo=0.6.1
+  - numpy
+  - ipopt
+  - scikit-learn-extra
+  - matplotlib
+  - scipy
+  - pytest
+  - cvxpy-base=1.6
+  - clarabel
+  - pip
+  - pip:
+      - moocore==0.3.2

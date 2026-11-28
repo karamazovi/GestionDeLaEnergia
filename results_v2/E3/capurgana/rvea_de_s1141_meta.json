@@ -1,0 +1,22 @@
+{
+ "algo": "rvea",
+ "op": "de",
+ "red": "capurgana",
+ "seed": 1141,
+ "pop": 200,
+ "ngen": null,
+ "cfg": "default",
+ "n_eval": 60000,
+ "pymoo": "0.6.1.5",
+ "n_sol": 5,
+ "n_feasible": 5,
+ "n_soc_terminal_viol": 0,
+ "hv": 0.14097486812247256,
+ "tiempo_s": 34.35684120003134,
+ "init": "mixed_0+50%@5%",
+ "vectorized": true,
+ "constraint_handling": "constraint_domination",
+ "norm_source": "final",
+ "n_eval_target": 60000,
+ "pop_eff": 200
+}

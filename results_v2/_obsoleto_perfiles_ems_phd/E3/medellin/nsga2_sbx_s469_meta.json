@@ -1,0 +1,22 @@
+{
+ "algo": "nsga2",
+ "op": "sbx",
+ "red": "medellin",
+ "seed": 469,
+ "pop": 200,
+ "ngen": null,
+ "cfg": "default",
+ "n_eval": 60000,
+ "pymoo": "0.6.1.5",
+ "n_sol": 200,
+ "n_feasible": 200,
+ "n_soc_terminal_viol": 0,
+ "hv": 0.27617693372294994,
+ "tiempo_s": 50.836566200014204,
+ "init": "mixed_0+50%@5%",
+ "vectorized": true,
+ "constraint_handling": "constraint_domination",
+ "norm_source": "final",
+ "n_eval_target": 60000,
+ "pop_eff": 200
+}

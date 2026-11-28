@@ -1,0 +1,11 @@
+algo_i,algo_j,stat,p_raw,p_corrected,reject_h0,significant
+NSGA-II,NSGA-III,117.0,0.016431,0.032862,True,✓
+NSGA-II,MOEAD,66.0,0.000313,0.000939,True,✓
+NSGA-II,RVEA,22.0,1e-06,6e-06,True,✓
+NSGA-II,MOPSO,31.0,4e-06,2e-05,True,✓
+NSGA-III,MOEAD,41.0,1.8e-05,7.2e-05,True,✓
+NSGA-III,RVEA,3.0,0.0,0.0,True,✓
+NSGA-III,MOPSO,3.0,0.0,0.0,True,✓
+MOEAD,RVEA,5.0,0.0,0.0,True,✓
+MOEAD,MOPSO,8.0,0.0,0.0,True,✓
+RVEA,MOPSO,121.0,0.02085,0.032862,True,✓
